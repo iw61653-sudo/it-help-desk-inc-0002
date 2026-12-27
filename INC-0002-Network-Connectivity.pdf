@@ -1,0 +1,83 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [3 0 R] >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3294 >>
+stream
+.08 .16 .27 rg 0 657 612 135 re f
+.53 .89 .81 rg BT /F2 11 Tf 44 753 Td (SIMULATED HOME LAB EXERCISE) Tj ET
+1 1 1 rg BT /F2 31 Tf 44 701 Td (IT Support Ticket) Tj ET
+1 1 1 rg BT /F2 22 Tf 440 702 Td (INC-0002) Tj ET
+0 .4 .35 rg BT /F2 10 Tf 44 624 Td (TECHNICIAN) Tj ET
+.08 .16 .27 rg BT /F2 14 Tf 44 600 Td (Omar Lopez) Tj ET
+0 .4 .35 rg BT /F2 10 Tf 175 624 Td (CATEGORY) Tj ET
+.08 .16 .27 rg BT /F2 14 Tf 175 600 Td (Network connectivity) Tj ET
+0 .4 .35 rg BT /F2 10 Tf 365 624 Td (PRIORITY) Tj ET
+.08 .16 .27 rg BT /F2 14 Tf 365 600 Td (Medium) Tj ET
+0 .4 .35 rg BT /F2 10 Tf 475 624 Td (STATUS) Tj ET
+.08 .16 .27 rg BT /F2 14 Tf 475 600 Td (Resolved) Tj ET
+.78 .86 .89 rg 44 572 524 1 re f
+.08 .16 .27 rg BT /F2 16 Tf 44 548 Td (Reported issue) Tj ET
+.08 .16 .27 rg BT /F1 12 Tf 44 526 Td (A user could not open websites on a Windows PC. To reproduce the issue in my home lab,) Tj ET
+.08 .16 .27 rg BT /F1 12 Tf 44 509 Td (I recorded normal connectivity and then disconnected the PC from Wi-Fi.) Tj ET
+.78 .86 .89 rg 44 480 524 1 re f
+.08 .16 .27 rg BT /F2 16 Tf 44 456 Td (Diagnosis) Tj ET
+.08 .16 .27 rg BT /F1 12 Tf 44 434 Td (The Wi-Fi section of ipconfig showed "Media disconnected" with no IPv4 address or) Tj ET
+.08 .16 .27 rg BT /F1 12 Tf 44 417 Td (default gateway. When I pinged 8.8.8.8, the PC reported "Destination host unreachable") Tj ET
+.08 .16 .27 rg BT /F1 12 Tf 44 400 Td (four times. Windows counted four responses, but none came from the destination.) Tj ET
+.78 .86 .89 rg 44 371 524 1 re f
+.08 .16 .27 rg BT /F2 16 Tf 44 347 Td (Cause and resolution) Tj ET
+.08 .16 .27 rg BT /F1 12 Tf 44 325 Td (The PC had lost its wireless connection. I reconnected it to the original Wi-Fi network) Tj ET
+.08 .16 .27 rg BT /F1 12 Tf 44 308 Td (and confirmed that the local IPv4 address, subnet mask and gateway matched the baseline.) Tj ET
+.08 .16 .27 rg BT /F2 16 Tf 44 261 Td (Connectivity checks) Tj ET
+.08 .16 .27 rg 44 220 524 26 re f
+1 1 1 rg BT /F2 10 Tf 54 229 Td (PING TARGET) Tj ET
+1 1 1 rg BT /F2 10 Tf 217 229 Td (BEFORE) Tj ET
+1 1 1 rg BT /F2 10 Tf 301 229 Td (DISCONNECTED) Tj ET
+1 1 1 rg BT /F2 10 Tf 440 229 Td (RECONNECTED) Tj ET
+.91 .96 .97 rg 44 194 524 26 re f
+.08 .16 .27 rg BT /F1 11 Tf 54 203 Td (Home router) Tj ET
+.08 .16 .27 rg BT /F1 11 Tf 217 203 Td (4 ms) Tj ET
+.08 .16 .27 rg BT /F1 11 Tf 301 203 Td (Untested) Tj ET
+.08 .16 .27 rg BT /F1 11 Tf 440 203 Td (3 ms) Tj ET
+.95 .97 .98 rg 44 168 524 26 re f
+.08 .16 .27 rg BT /F1 11 Tf 54 177 Td (Google DNS   8.8.8.8) Tj ET
+.08 .16 .27 rg BT /F1 11 Tf 217 177 Td (37 ms) Tj ET
+.08 .16 .27 rg BT /F1 11 Tf 301 177 Td (Unreachable) Tj ET
+.08 .16 .27 rg BT /F1 11 Tf 440 177 Td (49 ms) Tj ET
+0 .4 .35 rg BT /F1 10 Tf 44 150 Td (Times show the average round trip for four successful replies per test.) Tj ET
+.78 .86 .89 rg 44 135 524 1 re f
+.08 .16 .27 rg BT /F2 16 Tf 44 111 Td (Final verification) Tj ET
+.08 .16 .27 rg BT /F1 12 Tf 44 89 Td (I used nslookup with the exact name www.google.com. and received public IPv4 and IPv6) Tj ET
+.08 .16 .27 rg BT /F1 12 Tf 44 72 Td (addresses. I opened Google in Microsoft Edge and confirmed that the homepage loaded.) Tj ET
+0 .4 .35 rg BT /F2 10 Tf 44 30 Td (OMAR LOPEZ    /    IT PORTFOLIO) Tj ET
+0 .4 .35 rg BT /F2 10 Tf 428 30 Td (HELP DESK PROJECTS     02) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3741
+%%EOF
